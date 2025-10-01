@@ -1,0 +1,4 @@
+00030210	#l->r: 3 sec, 2 rock, 1 ship, good parity, HAS ERROR 
+
+3	5.0	8.0	4.0	2.0	# error line, too few rock items
+2	25.0	12.0	-8.0	4.0	2.0	# another rock

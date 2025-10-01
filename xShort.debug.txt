@@ -1,0 +1,74 @@
+DEBUG: clear_comment read 	#l->r: 1 sec, 1 rock, 1 ship, good parity 
+DEBUG: valid_bits  0001 0000 0000 0001 0000 0010 0001 0000
+    That is 4 one bits
+DEBUG: clear_comment read 	#slow rock size 4
+DEBUG: clear_comment read  #ship 1 at zero degrees
+Time:  0.0000
+      1 Rock at (15.0000, 10.0000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.0625
+Time:  0.0625
+      1 Rock at (15.5000, 10.2500), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.1250
+Time:  0.1250
+      1 Rock at (16.0000, 10.5000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.1875
+Time:  0.1875
+      1 Rock at (16.5000, 10.7500), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.2500
+Time:  0.2500
+      1 Rock at (17.0000, 11.0000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.3125
+Time:  0.3125
+      1 Rock at (17.5000, 11.2500), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.3750
+Time:  0.3750
+      1 Rock at (18.0000, 11.5000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.4375
+Time:  0.4375
+      1 Rock at (18.5000, 11.7500), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.5000
+Time:  0.5000
+      1 Rock at (19.0000, 12.0000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.5625
+Time:  0.5625
+      1 Rock at (19.5000, 12.2500), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.6250
+Time:  0.6250
+      1 Rock at (20.0000, 12.5000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.6875
+Time:  0.6875
+      1 Rock at (20.5000, 12.7500), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.7500
+Time:  0.7500
+      1 Rock at (21.0000, 13.0000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.8125
+Time:  0.8125
+      1 Rock at (21.5000, 13.2500), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.8750
+Time:  0.8750
+      1 Rock at (22.0000, 13.5000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 0.9375
+Time:  0.9375
+      1 Rock at (22.5000, 13.7500), Velocity: (  8.00,   4.00), Mass:  0.0
+
+DEBUG: et is 1.0000
+Time:  1.0000
+      1 Rock at (23.0000, 14.0000), Velocity: (  8.00,   4.00), Mass:  0.0
+
+Returning 0
+Total runtime is 0.001629591 seconds

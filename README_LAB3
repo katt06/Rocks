@@ -1,0 +1,61 @@
+Author: Kate Tang
+Hours: 1
+
+THIS IS THE README FILE FOR LAB 3.
+
+BY SUBMITTING THIS FILE TO CARMEN, I CERTIFY THAT I HAVE PERFORMED ALL
+OF THE WORK TO DETERMINE THE ANSWERS FOUND WITHIN THIS FILE MYSELF WITH NO ASSISTANCE
+FROM ANY PERSON OTHER THAN THE INSTRUCTOR OF THIS COURSE OR ONE OF OUR UNDERGRADUATE
+GRADERS.
+
+Comments:
+    1. What was hard: Understanding the task at hand and breaking it down into smaller steps took a lot of time. Applying the C we learned in class to the lab quickly was difficult.
+
+    2. What was easy:
+    Once the problem was broken down and each function was labeled with their "one job", it was easier to connect the various functions and files.
+
+    3. Places where programming reinforced what we went over in class:
+    When programming bits, I used shifting and masking. For input, I learned to use pointers.
+
+
+
+
+
+LAB3:
+
+
+Final output -> final actions(cleans up the rocks)
+
+INPUT:
+- all the rocks will be added
+- read to a rock struct instead of array
+
+OUTPUT:
+- Using it more than once but the same
+
+FILES:
+- static keword use now, static doesn't let a file be used elsewhere outside the file
+- (static functions wont appear in the header files)
+- PUT STATICS FIRST, order matters
+
+Callbacks: (in output?? or in graphics lol)
+- function ptrs
+- consider typedefs for rock functions (they all take a rock ptr as their only parameter and don't have a return type)
+
+add DO_BUMPS to debug.h
+- set it to 1
+How to know if two rocks hit: look at coordinates(positions) 
+- is the sum of the radi smaller than the distance between the centers of the rocks
+- center2center < r1 + r2 (OH THEY HIT)
+- take the overlap to 0
+
+Adjusting velocity:
+- smth about two x and two y??
+
+
+
+
+
+
+
+

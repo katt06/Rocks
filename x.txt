@@ -1,0 +1,4 @@
+DEBUG: clear_comment read 00030210	#l->r: 3 sec, 2 rock, 1 ship, parity correct
+ERROR: bits are not valid
+ERROR: invalid time limitReturning 0
+Total runtime is 0.000745535 seconds

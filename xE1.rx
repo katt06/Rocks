@@ -1,0 +1,5 @@
+00030410	#l->r: 3 sec, 4 rock, 1 ship, good parity ERROR EOF
+
+3	5.0	8.0	4.0	2.0	4.0	#slow rock size 4
+2	25.0	12.0	-8.0	4.0	2.0	#fast rock size 2
+

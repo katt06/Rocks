@@ -1,0 +1,129 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.8	//
+ARRAY_SIZE	subscripts.h	21;"	d
+Belt	structs.h	/^struct Belt{$/;"	s
+CFLAGS	makefile	/^CFLAGS= -std=c99 -pedantic -Wformat -Wreturn-type -I.\/librx -I.\/xfiles$/;"	m
+COLOR	prototypes/proto1.c	12;"	d	file:
+COLOR	prototypes/proto2.c	17;"	d	file:
+DEBUG	debug.h	20;"	d
+DEBUG_ENEX	debug.h	22;"	d
+DELTA_T	constants.h	2;"	d
+FAILURE	constants.h	11;"	d
+FOUR	constants.h	7;"	d
+GRAPHICS	debug.h	18;"	d
+LDFLAGS	makefile	/^LDFLAGS= -L. $/;"	m
+LIBS	makefile	/^LIBS= -lrx  -lncursesw  -lm$/;"	m
+MASS	prototypes/proto1.c	17;"	d	file:
+MASS	prototypes/proto2.c	22;"	d	file:
+NUM_SHIPS	structs.h	30;"	d
+PandV	structs.h	/^struct PandV$/;"	s
+ROCK_SIZE	constants.h	8;"	d
+RVAL_BAD_INPUT	lab3.c	46;"	d	file:
+RVAL_INIT_FAIL	lab3.c	45;"	d	file:
+RX_MASK	bits.c	14;"	d	file:
+RX_MASK	prototypes/proto3.c	13;"	d	file:
+RX_SHIFT	bits.c	13;"	d	file:
+RX_SHIFT	prototypes/proto3.c	12;"	d	file:
+Rock	structs.h	/^struct Rock$/;"	s
+RockFunc	proto1_iterator.c	/^typedef void (*RockFunc)(struct Rock *rock);$/;"	t	file:
+RockFunc	rock.h	/^typedef void (*RockFunc)(struct Rock *rock);$/;"	t
+SPACEX	constants.h	4;"	d
+SPACEY	constants.h	5;"	d
+SS_ANGLE	subscripts.h	15;"	d
+SS_COLOR	subscripts.h	8;"	d
+SS_MASS	subscripts.h	18;"	d
+SS_SCORE	subscripts.h	16;"	d
+SS_VX	subscripts.h	11;"	d
+SS_VY	subscripts.h	12;"	d
+SS_X	subscripts.h	9;"	d
+SS_Y	subscripts.h	10;"	d
+SUCCESS	constants.h	10;"	d
+Ships	structs.h	/^struct Ships$/;"	s
+Sim	structs.h	/^struct Sim$/;"	s
+TEXT	debug.h	17;"	d
+TIME_MASK	bits.c	16;"	d	file:
+TIME_SHIFT	bits.c	15;"	d	file:
+VERBOSE	debug.h	16;"	d
+X_POS	prototypes/proto1.c	13;"	d	file:
+X_POS	prototypes/proto2.c	18;"	d	file:
+X_VEL	prototypes/proto1.c	15;"	d	file:
+X_VEL	prototypes/proto2.c	20;"	d	file:
+Y_POS	prototypes/proto1.c	14;"	d	file:
+Y_POS	prototypes/proto2.c	19;"	d	file:
+Y_VEL	prototypes/proto1.c	16;"	d	file:
+Y_VEL	prototypes/proto2.c	21;"	d	file:
+_GNU_SOURCE	input.c	4;"	d	file:
+_GNU_SOURCE	proto4_input.c	3;"	d	file:
+add_rock	proto4_input.c	/^bool add_rock(struct Sim *sim, const struct Rock *rock)$/;"	f
+add_rock	proto5_addRock.c	/^bool add_rock(struct Sim *sim, const struct Rock *rock)$/;"	f
+angle	structs.h	/^    double angle;$/;"	m	struct:Ships
+array	structs.h	/^    struct Rock *array;$/;"	m	struct:Belt	typeref:struct:Belt::Rock
+belt	structs.h	/^    struct Rock *belt; \/\/dynamic array of rocks$/;"	m	struct:Sim	typeref:struct:Sim::Rock
+capacity	structs.h	/^    int capacity; \/\/allocated capacity of the belt array$/;"	m	struct:Sim
+clear_comment	input.c	/^void clear_comment(FILE *fp)$/;"	f
+clear_comment	proto4_input.c	/^void clear_comment(FILE *fp)$/;"	f
+color	structs.h	/^    int color;$/;"	m	struct:Rock
+color	structs.h	/^    int color;$/;"	m	struct:Ships
+do_everything	sim.c	/^int do_everything(){$/;"	f
+draw_a_rock	graphics.c	/^void draw_a_rock(const struct Rock *rock)$/;"	f
+draw_a_rock	prototypes/proto4.c	/^void draw_a_rock(const double rock[])$/;"	f
+elapsed_time	structs.h	/^    double elapsed_time;$/;"	m	struct:Sim
+elastic_va_final	proto3_physics.c	/^double elastic_va_final(double v_a, double mass_a, double v_b, double mass_b)$/;"	f
+final_draw	graphics.c	/^void final_draw(double et, const double rock[])$/;"	f
+final_output	output.c	/^void final_output(double elapsedT, const double rock[])$/;"	f
+game_is_on	sim.c	/^bool game_is_on(double elapsedT, double time_limit)$/;"	f
+in_fp	structs.h	/^    FILE *in_fp;$/;"	m	struct:Sim
+init	lab3.c	/^bool init()$/;"	f
+iterate	proto1_iterator.c	/^void iterate(struct Rock rocks[], int num_rocks, RockFunc func){$/;"	f
+main	lab3.c	/^int main()$/;"	f
+main	proto1_iterator.c	/^int main()$/;"	f
+main	proto3_physics.c	/^int main(){$/;"	f
+main	proto4_input.c	/^int main(void) {$/;"	f
+main	proto5_addRock.c	/^int main(void) {$/;"	f
+main	prototypes/proto1.c	/^int main()$/;"	f
+main	prototypes/proto2.c	/^int main()$/;"	f
+main	prototypes/proto3.c	/^int main()$/;"	f
+main	prototypes/proto4.c	/^int main() {$/;"	f
+main	prototypes/proto5.c	/^int main() {$/;"	f
+mass	structs.h	/^    double mass;$/;"	m	struct:Rock
+mass	structs.h	/^    double mass;$/;"	m	struct:Ships
+master_draw	graphics.c	/^void master_draw(double et, const double rock[])$/;"	f
+master_input	input.c	/^int master_input(FILE *fp, double rock[])$/;"	f
+master_output	output.c	/^void master_output(double elapsedT, const double rock[])$/;"	f
+master_print	text.c	/^void master_print(FILE *fp, const double rock[], double elapsedT)$/;"	f
+move_rock	prototypes/proto2.c	/^void move_rock(double rock[])$/;"	f
+move_stuff	sim.c	/^void move_stuff(double rock[])$/;"	f
+num_elements	structs.h	/^    int num_elements;$/;"	m	struct:Belt
+num_rocks	structs.h	/^    int num_rocks; \/\/current number of rocks in the belt array$/;"	m	struct:Sim
+num_rocks	structs.h	/^    int num_rocks;$/;"	m	struct:Belt
+out_fp	structs.h	/^    FILE *out_fp;$/;"	m	struct:Sim
+print_rock	prototypes/proto1.c	/^void print_rock(double rock[])$/;"	f
+print_rock	prototypes/proto2.c	/^void print_rock(double rock[])$/;"	f
+print_rock	text.c	/^void print_rock(FILE *fp, const double rock[])$/;"	f
+pv	structs.h	/^    struct PandV pv;$/;"	m	struct:Rock	typeref:struct:Rock::PandV
+pv	structs.h	/^    struct PandV pv;$/;"	m	struct:Ships	typeref:struct:Ships::PandV
+read_a_rock	input.c	/^bool read_a_rock(FILE *fp, const struct Rock *rock)$/;"	f
+read_a_rock	proto4_input.c	/^bool read_a_rock(FILE *fp, struct Rock *rock)$/;"	f
+read_all_rocks	input.c	/^int read_all_rocks(FILE *fp, int count, struct Rock *rock)$/;"	f
+read_and_add_rock	proto4_input.c	/^bool read_and_add_rock(FILE *fp, struct Sim *sim){$/;"	f
+read_bits	input.c	/^unsigned int read_bits(FILE *fp)$/;"	f
+rock_from_bits	bits.c	/^int rock_from_bits(unsigned int bits)$/;"	f
+rock_from_bits	prototypes/proto3.c	/^int rock_from_bits(unsigned int hex)$/;"	f
+ships	structs.h	/^    struct Ships ships[NUM_SHIPS];$/;"	m	struct:Sim	typeref:struct:Sim::Ships
+sim	structs.h	/^    struct Sim *sim;$/;"	m	struct:Rock	typeref:struct:Rock::Sim
+sim	structs.h	/^    struct Sim *sim;$/;"	m	struct:Ships	typeref:struct:Ships::Sim
+sim_loop	sim.c	/^void sim_loop(double time_limit, double rock[])$/;"	f
+teardown	lab3.c	/^void teardown()$/;"	f
+time_from_bits	bits.c	/^int time_from_bits(unsigned int bits)$/;"	f
+time_limit	structs.h	/^    double time_limit;$/;"	m	struct:Sim
+valid_bits	bits.c	/^bool valid_bits(unsigned int bits)$/;"	f
+valid_bits	prototypes/proto5.c	/^bool valid_bits(unsigned int hex)$/;"	f
+wrap	sim.c	/^void wrap(double rock[]) {$/;"	f
+x_position	structs.h	/^    double x_position;$/;"	m	struct:PandV
+x_velocity	structs.h	/^    double x_velocity;$/;"	m	struct:PandV
+y_position	structs.h	/^    double y_position;$/;"	m	struct:PandV
+y_velocity	structs.h	/^    double y_velocity;$/;"	m	struct:PandV

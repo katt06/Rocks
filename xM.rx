@@ -1,0 +1,7 @@
+80010210	#l->r: 1 sec, 2 rock, 1 ship, parity correct
+
+2	25.0	15.0	-10.0	-10.0	2.0	#fast rock size 2
+3	15.0	5.0	4.0	4.0	5.0	#slow rock size 5
+
+5	10.0	0.0	2.0	2.0	45 #ship 1 at 45 degrees
+

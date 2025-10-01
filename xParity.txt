@@ -1,0 +1,4 @@
+ERROR: master_input received invalid bits 00030211
+ERROR: Input failed or invalid time limit.
+Returning 2
+Total runtime is 0.000706434 seconds

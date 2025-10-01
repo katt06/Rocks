@@ -1,0 +1,14 @@
+Time:  0.0000
+      2 Rock at (25.0000, 12.0000), Velocity: ( -8.00,   4.00), Mass:  2.0
+
+Time:  1.0000
+      2 Rock at (17.0000, 16.0000), Velocity: ( -8.00,   4.00), Mass:  2.0
+
+Time:  2.0000
+      2 Rock at ( 9.0000,  0.0000), Velocity: ( -8.00,   4.00), Mass:  2.0
+
+Time:  3.0000
+      2 Rock at ( 1.0000,  4.0000), Velocity: ( -8.00,   4.00), Mass:  2.0
+
+Returning 0
+Total runtime is 0.000112295 seconds

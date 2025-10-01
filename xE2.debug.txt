@@ -1,0 +1,22 @@
+DEBUG: -> entering do_everything
+DEBUG: -> entering master_input
+DEBUG: -> entering read_bits
+DEBUG: -> entering clear_comment
+DEBUG: clear_comment read 	#l->r: 3 sec, 2 rock, 1 ship, good parity, HAS ERROR 
+DEBUG: <- exiting clear_comment
+DEBUG: <- exiting read_bits with bits = 00030210
+DEBUG: -> entering valid_bits with bits = 30210
+DEBUG: valid_bits  0000 0000 0000 0011 0000 0010 0001 0000
+    That is 4 one bits
+DEBUG: <- exiting valid_bits with true
+DEBUG: -> entering time_from_bits with bits = 30210
+DEBUG: <- exiting time_from_bits with time = 3
+DEBUG: -> entering rocks_from_bits with bits = 30210
+DEBUG: <- exiting rocks_from_bits with rocks = 2
+DEBUG: -> entering read_rocks looking for 2 rocks
+DEBUG: -> entering read_a_rock
+ERROR: read_a_rock failed to read rock data 5
+ERROR: read_rocks failed to read rock data for rock 0
+ERROR: Input failed or invalid time limit.
+Returning 2
+Total runtime is 0.001269579 seconds

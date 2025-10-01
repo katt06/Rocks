@@ -1,0 +1,7 @@
+00030211	#l->r: 3 sec, 2 rock, 1 ship, bad parity 
+
+2	25.0	12.0	-8.0	4.0	2.0	#fast rock size 2
+3	10.0	5.0	4.0	4.0	7.0	#slow rock size 7
+
+1	15.0	10.0	-4.0	-4.0	30 #ship 1 at 30 degrees
+
